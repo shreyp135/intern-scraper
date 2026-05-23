@@ -1,0 +1,12 @@
+requests
+httpx
+beautifulsoup4
+rapidfuzz
+sentence-transformers
+telethon
+gspread
+google-auth
+google-auth-oauthlib
+python-dotenv
+groq
+lxml
